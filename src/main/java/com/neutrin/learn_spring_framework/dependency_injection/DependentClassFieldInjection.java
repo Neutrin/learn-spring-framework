@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 
 
 @Component
-public class DependentClass {
+public class DependentClassFieldInjection {
 
     @Autowired
     private DependencyOne dependencyOne;

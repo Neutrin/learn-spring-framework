@@ -13,7 +13,10 @@ public class DependencyInjectionStarterClass {
 
         try(var context = new AnnotationConfigApplicationContext(DependencyInjectionStarterClass.class)) {
 
-            System.out.println(context.getBean(DependentClass.class));
+            //System.out.println(context.getBean(DependentClassFieldInjection.class));
+            //System.out.println(context.getBean(DependentClassSetterInjection.class));
+            System.out.println(context.getBean(DependentClassConstructorInjection.class));
+
         }
     }
 }
